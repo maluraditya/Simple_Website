@@ -48,7 +48,7 @@ const BuySection = () => {
   const handleBuy = () => {
     addToCart({
       id: `iphone17pro-${COLORS[selectedColor].name}-${STORAGE[selectedStorage].label}`,
-      name: 'iPhone 17 Pro',
+      name: 'iPhone 16 Pro',
       color: COLORS[selectedColor].name,
       storage: STORAGE[selectedStorage].label,
       price: totalPrice,
@@ -63,7 +63,7 @@ const BuySection = () => {
         <div className={styles.imageCol}>
           <img
             src="/images/iphone-colors.png"
-            alt="iPhone 17 Pro color lineup"
+            alt="iPhone 16 Pro color lineup"
             className={styles.colorsImage}
             loading="lazy"
           />
@@ -73,7 +73,7 @@ const BuySection = () => {
         <div className={styles.configCol}>
           <p className={styles.eyebrow}>New</p>
           <h2 className={styles.headline}>
-            Buy iPhone 17 Pro
+            Buy iPhone 16 Pro
           </h2>
           <p className={styles.fromPrice}>From ${totalPrice}</p>
 

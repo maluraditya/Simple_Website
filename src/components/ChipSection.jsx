@@ -97,7 +97,7 @@ const ChipSection = () => {
           <img
             ref={chipImageRef}
             src="/images/chip-a19.png"
-            alt="A19 Pro chip"
+            alt="A18 Pro chip"
             className={styles.chipImage}
             loading="lazy"
           />
@@ -107,15 +107,15 @@ const ChipSection = () => {
         <div className={styles.chipInfo}>
           <p className={styles.eyebrow}>Performance</p>
           <h2 className={styles.headline} ref={headlineRef}>
-            A19 Pro chip.<br />
+            A18 Pro chip.<br />
             A monster win for gaming.
           </h2>
           <p className={styles.desc} ref={descRef}>
-            A19 Pro is an entirely new class of iPhone chip that delivers the
+            A18 Pro is an entirely new class of iPhone chip that delivers the
             best graphic performance by far. Mobile games will look and feel
             so immersive, with incredibly detailed environments and characters.
-            And with industry-leading speed and efficiency, A19 Pro can handle
-            all the advanced features of iPhone 17 Pro, including hardware-accelerated
+            And with industry-leading speed and efficiency, A18 Pro can handle
+            all the advanced features of iPhone 16 Pro, including hardware-accelerated
             ray tracing — a first for iPhone.
           </p>
 

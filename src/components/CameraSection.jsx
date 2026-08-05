@@ -89,7 +89,7 @@ const CameraSection = () => {
         <img
           ref={imageRef}
           src="/images/camera-closeup.png"
-          alt="iPhone 17 Pro camera system close-up"
+          alt="iPhone 16 Pro camera system close-up"
           className={styles.cameraImage}
           loading="lazy"
         />
@@ -136,11 +136,11 @@ const CameraSection = () => {
         <div className={styles.landscapeInner} ref={landscapeRef}>
           <img
             src="/images/hero-lifestyle.png"
-            alt="Landscape photo shot on iPhone 17 Pro"
+            alt="Landscape photo shot on iPhone 16 Pro"
             className={styles.landscapeImage}
             loading="lazy"
           />
-          <p className={styles.landscapeCaption}>Shot on iPhone 17 Pro</p>
+          <p className={styles.landscapeCaption}>Shot on iPhone 16 Pro</p>
         </div>
       </div>
     </section>

@@ -88,7 +88,7 @@ const DisplaySection = () => {
         <img
           ref={phoneRef}
           src="/images/display-screen.png"
-          alt="iPhone 17 Pro display showing vivid underwater scene"
+          alt="iPhone 16 Pro display showing vivid underwater scene"
           className={styles.phoneImage}
           loading="lazy"
         />

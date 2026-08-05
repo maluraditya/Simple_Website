@@ -22,26 +22,26 @@ const Hero = () => {
         { opacity: 0, y: 30, scale: 0.96 },
         { opacity: 1, y: 0, scale: 1, duration: 1.2 }
       )
-      .fromTo(subtitleRef.current,
-        { opacity: 0, y: 20 },
-        { opacity: 1, y: 0, duration: 0.8 },
-        '-=0.6'
-      )
-      .fromTo(priceRef.current,
-        { opacity: 0, y: 15 },
-        { opacity: 1, y: 0, duration: 0.6 },
-        '-=0.4'
-      )
-      .fromTo(ctaRef.current,
-        { opacity: 0, y: 15 },
-        { opacity: 1, y: 0, duration: 0.6 },
-        '-=0.3'
-      )
-      .fromTo(imageRef.current,
-        { opacity: 0, y: 60, scale: 0.92 },
-        { opacity: 1, y: 0, scale: 1, duration: 1.4, ease: 'power2.out' },
-        '-=0.8'
-      );
+        .fromTo(subtitleRef.current,
+          { opacity: 0, y: 20 },
+          { opacity: 1, y: 0, duration: 0.8 },
+          '-=0.6'
+        )
+        .fromTo(priceRef.current,
+          { opacity: 0, y: 15 },
+          { opacity: 1, y: 0, duration: 0.6 },
+          '-=0.4'
+        )
+        .fromTo(ctaRef.current,
+          { opacity: 0, y: 15 },
+          { opacity: 1, y: 0, duration: 0.6 },
+          '-=0.3'
+        )
+        .fromTo(imageRef.current,
+          { opacity: 0, y: 60, scale: 0.92 },
+          { opacity: 1, y: 0, scale: 1, duration: 1.4, ease: 'power2.out' },
+          '-=0.8'
+        );
 
       // Parallax on scroll
       gsap.to(imageRef.current, {
@@ -84,14 +84,14 @@ const Hero = () => {
   return (
     <section className={styles.hero} ref={sectionRef} id="hero">
       <div className={styles.content}>
-        <h1 className={styles.title} ref={titleRef}>iPhone 17 Pro</h1>
+        <h1 className={styles.title} ref={titleRef}>iPhone 16 Pro</h1>
         <h2 className={styles.subtitle} ref={subtitleRef}>Titanium. So strong. So light. So Pro.</h2>
         <p className={styles.price} ref={priceRef}>From $1199 or $49.95/mo. for 24 mo.*</p>
         <div className={styles.cta} ref={ctaRef}>
           <a href="#buy" className="btn-primary">Buy</a>
           <a href="#learn-more" className="link-cta">
             Learn more
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m9 18 6-6-6-6" /></svg>
           </a>
         </div>
       </div>

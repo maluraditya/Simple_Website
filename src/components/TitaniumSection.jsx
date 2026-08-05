@@ -96,7 +96,7 @@ const TitaniumSection = () => {
           Forged in titanium.
         </h2>
         <p className={styles.body} ref={bodyRef}>
-          iPhone 17 Pro has a strong and light aerospace-grade titanium
+          iPhone 16 Pro has a strong and light aerospace-grade titanium
           design with a textured matte-glass back. And it introduces a
           contoured edge and the thinnest borders ever on iPhone — for
           an even more immersive display.
@@ -108,7 +108,7 @@ const TitaniumSection = () => {
         <div className={styles.imageInner} ref={imageRef}>
           <img
             src="/images/titanium-side.png"
-            alt="iPhone 17 Pro titanium side view"
+            alt="iPhone 16 Pro titanium side view"
             className={styles.image}
             loading="lazy"
           />
